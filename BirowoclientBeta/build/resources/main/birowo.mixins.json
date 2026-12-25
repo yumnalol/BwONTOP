@@ -1,0 +1,43 @@
+{
+	"required": true,
+	"minVersion": "0.8",
+	"package": "com.birowo.client.platform.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"client": [
+		"FogRendererMixin",
+		"CameraMixin",
+		"BlockOverlayWorldRendererMixin",
+		"ChatHudMixin",
+		"ClientConnectionMixin",
+		"ClientPlayNetworkHandlerMixin",
+		"ClientPlayerEntityMixin",
+		"ClientPlayerInteractionManagerAccessor",
+		"ClientPlayerInteractionManagerMixin",
+		"ClientWorldMixin",
+		"ClientWorldPropertiesMixin",
+		"EntityMixin",
+		"FastExpMixin",
+		"MinecraftClientFastPlaceMixin",
+		"CombatFeatureAttackMixin",
+		"ChunkFinderV2BlockChangeMixin",
+		"ChunkOcclusionDataBuilderMixin",
+		"HeldItemRendererMixin",
+		"HandAuraHeldItemRendererMixin",
+		"LivingEntityMixin",
+		"InputAccessor",
+		"KeyBindingAccessor",
+		"KeyboardInputMixin",
+		"LightmapTextureManagerMixin",
+		"MinecraftClientAccessor",
+		"MouseMixin",
+		"MotionBlurGameRendererMixin",
+		"NameProtectDrawContextMixin",
+		"NameProtectEntityRendererMixin",
+		"NameProtectTextRendererMixin",
+		"SkyRenderingMixin",
+		"WorldWeatherMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
